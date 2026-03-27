@@ -1,0 +1,23 @@
+[
+  {
+    "id": "TEST-001",
+    "action_pattern": "actions/checkout@v2",
+    "severity": "critical",
+    "description": "Test advisory for actions/checkout@v2",
+    "reference": "https://example.com/TEST-001"
+  },
+  {
+    "id": "TEST-002",
+    "action_pattern": "actions/setup-python@v1",
+    "severity": "high",
+    "description": "Test advisory for actions/setup-python@v1",
+    "reference": "https://example.com/TEST-002"
+  },
+  {
+    "id": "ABOM-2023-001",
+    "action_pattern": "/actions/checkout@*",
+    "severity": "critical",
+    "description": "Malicious checkout action variant",
+    "reference": "https://security.example.com/ABOM-2023-001"
+  }
+]
